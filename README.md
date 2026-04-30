@@ -171,9 +171,9 @@ Successful implementation will enhance infrastructure quality, reduce costs, and
 
 ## Contact
 
-**Author**: Joseph Arimathea  
-**Email**: f16f01bdbb754b154f0b3b1fdaae9c00f36c5c0c@proton.me  
-**Date**: September 2025
+**Author**: Allan Registos
+**Email**: allan.registos@gmail.com  
+**Date**: September 2025 <Released date>
 
 ---
 
