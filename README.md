@@ -177,6 +177,40 @@ Successful implementation will enhance infrastructure quality, reduce costs, and
 
 ---
 
+## Proof of Authorship
+
+To verify the authorship and integrity of this whitepaper, follow these steps:
+
+### 1. Import the Public Key
+
+Import the author's GPG public key into your local keychain:
+
+```bash
+gpg --import allan_registos_pub.asc
+```
+
+### 2. Verify the Signature
+
+Verify the cryptographic signature on the whitepaper PDF:
+
+```bash
+gpg --verify DPWH_Anti_Corruption_Whitepaper.pdf.asc DPWH_Anti_Corruption_Whitepaper.pdf
+```
+
+### 3. Expected Result
+
+A successful verification will display:
+
+```
+gpg: Signature made Thu 30 Apr 2026 11:23:16 AM PST
+gpg:                using RSA key DDAA1A841810340659F7F0704654D7DD338CD122
+gpg: Good signature from "Allan E. Registos <allan.registos@gmail.com>" [ultimate]
+```
+
+This confirms that the document has not been tampered with and was authentically authored by Allan E. Registos.
+
+---
+
 ## References
 
 See the original whitepaper for complete references to academic sources, patents, and technical resources.
